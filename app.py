@@ -27,7 +27,8 @@ def load_data():
     return df
     
 
-# Cargar datos
+# cambio de comentario
+#Segundo cambio
 data = load_data()
 
 # Graficar serie
